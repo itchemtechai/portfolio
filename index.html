@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+
+    header {
+      padding: 5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 1rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin-inline: auto;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 4rem 1rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .skills span {
+      display: inline-block;
+      margin: 0.4rem;
+      padding: 0.4rem 0.7rem;
+      background: #1f2933;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hi, I'm Your Name 👋</h1>
+    <p>
+      A Frontend / Full-Stack Developer building clean, modern web experiences.
+    </p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a developer with a passion for creating fast, accessible, and visually
+      appealing web applications. I enjoy turning complex problems into simple
+      solutions.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>A short description of what this project does.</p>
+        <a href="#">GitHub →</a>
+      </div>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>A short description of what this project does.</p>
+        <a href="#">Live Demo →</a>
+      </div>
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>A short description of what this project does.</p>
+        <a href="#">GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>Node.js</span>
+      <span>Git</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:youremail@example.com">youremail@example.com</a><br/>
+      GitHub: <a href="#">github.com/yourname</a><br/>
+      LinkedIn: <a href="#">linkedin.com/in/yourname</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
